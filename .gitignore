@@ -1,0 +1,8 @@
+.vercel
+node_modules
+cloudflared.exe
+cloudflared.err
+cloudflared.out
+cloudflared-public.err
+cloudflared-public.out
+cloudflared-public.log

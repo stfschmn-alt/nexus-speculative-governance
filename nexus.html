@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NEXUS — A speculative governance platform visualizing the contradictions between utopian promises and dystopian realities." />
+  <meta name="theme-color" content="#10b981" />
+  <title>NEXUS — Speculative Governance Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="nexus.css" />
+</head>
+<body>
+  <div id="loading-screen" role="status" aria-label="Loading NEXUS">
+    <div class="loading-logo">NEXUS</div>
+    <div class="loading-sub">Speculative Governance Platform</div>
+    <div class="loading-bar"><div class="loading-fill"></div></div>
+  </div>
+
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <nav id="radial-nav" aria-label="Space navigation">
+    <button id="nav-toggle-btn" class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation menu">⬡</button>
+    <div id="nav-menu" class="nav-menu" role="menu">
+      <button class="nav-item active" type="button" data-space="onboarding" role="menuitem"><span class="nav-icon">📖</span><span class="nav-label">Narrative</span></button>
+      <button class="nav-item" type="button" data-space="digital-id" role="menuitem"><span class="nav-icon">🪪</span><span class="nav-label">Digital ID</span></button>
+      <button class="nav-item" type="button" data-space="dashboard" role="menuitem"><span class="nav-icon">🌐</span><span class="nav-label">Dashboard</span></button>
+      <button class="nav-item" type="button" data-space="purpose" role="menuitem"><span class="nav-icon">⚙️</span><span class="nav-label">Purpose</span></button>
+      <button class="nav-item" type="button" data-space="democracy" role="menuitem"><span class="nav-icon">🗳️</span><span class="nav-label">Democracy</span></button>
+      <button class="nav-item" type="button" data-space="meta" role="menuitem"><span class="nav-icon">👁️</span><span class="nav-label">Meta-Hub</span></button>
+    </div>
+  </nav>
+
+  <div id="modal-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">✕</button>
+      <h2 id="modal-title" class="modal-title"></h2>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <main>
+    <section id="space-onboarding" class="space active">
+      <div class="hero">
+        <p class="eyebrow">v2.4.1 — classified speculative</p>
+        <h1 class="hero-title">The Governance Paradox</h1>
+        <p class="hero-copy">Every system designed to liberate contains the architecture of control. Hover over each moment in history. Watch the promise fracture.</p>
+        <p class="phil-question">"What contradictions will we accept in exchange for security and belonging?"</p>
+      </div>
+
+      <div class="timeline" role="list" aria-label="Governance evolution timeline">
+        <article class="timeline-node" tabindex="0" role="listitem" data-node-id="sdg" data-year="2015" data-title="The Sustainable Development Goals" data-description="193 nations commit to 17 goals for human flourishing." data-contradiction="Each goal becomes a justification for interoperable identity collection and biometric scoring.">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <p class="timeline-year">2015</p>
+            <h2 class="timeline-title">The Sustainable Development Goals</h2>
+            <p class="timeline-desc">193 nations commit to 17 goals for human flourishing.</p>
+            <span class="hover-timer"></span>
+          </div>
+        </article>
+        <article class="timeline-node" tabindex="0" role="listitem" data-node-id="4ir" data-year="2016" data-title="The Fourth Industrial Revolution" data-description="Technological fusion promises abundance and human potential." data-contradiction="Automation forecasts and behavioral income controls rise together under the language of efficiency.">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <p class="timeline-year">2016</p>
+            <h2 class="timeline-title">The Fourth Industrial Revolution</h2>
+            <p class="timeline-desc">Technological fusion promises abundance and human potential.</p>
+            <span class="hover-timer"></span>
+          </div>
+        </article>
+        <article class="timeline-node" tabindex="0" role="listitem" data-node-id="reset" data-year="2020" data-title="The Great Reset Initiative" data-description="Global leaders promise equitable, sustainable post-crisis reconstruction." data-contradiction="Stakeholder governance reroutes political power through boards, standards, and scorecards outside electoral control.">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <p class="timeline-year">2020</p>
+            <h2 class="timeline-title">The Great Reset Initiative</h2>
+            <p class="timeline-desc">Global leaders promise equitable, sustainable post-crisis reconstruction.</p>
+            <span class="hover-timer"></span>
+          </div>
+        </article>
+        <article class="timeline-node" tabindex="0" role="listitem" data-node-id="cbdc" data-year="2022" data-title="CBDC Networks" data-description="Digital currency systems promise inclusion and frictionless payments." data-contradiction="Programmable money turns spending rules, geography, and time into governance levers.">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <p class="timeline-year">2022</p>
+            <h2 class="timeline-title">CBDC Networks</h2>
+            <p class="timeline-desc">Digital currency systems promise inclusion and frictionless payments.</p>
+            <span class="hover-timer"></span>
+          </div>
+        </article>
+        <article class="timeline-node" tabindex="0" role="listitem" data-node-id="dpi" data-year="2025" data-title="Digital Public Infrastructure" data-description="Identity, payments, and data exchange promise universal service delivery." data-contradiction="Unified rails produce a single citizen graph with new pathways for exclusion, profiling, and cross-border surveillance.">
+          <span class="timeline-dot"></span>
+          <div class="timeline-card">
+            <p class="timeline-year">2025</p>
+            <h2 class="timeline-title">Digital Public Infrastructure</h2>
+            <p class="timeline-desc">Identity, payments, and data exchange promise universal service delivery.</p>
+            <span class="hover-timer"></span>
+          </div>
+        </article>
+      </div>
+
+      <div class="hero-cta">
+        <button class="pill-btn" type="button" onclick="navigateTo('digital-id')">Enter the System →</button>
+      </div>
+    </section>
+
+    <section id="space-digital-id" class="space">
+      <header class="space-header">
+        <p class="eyebrow">Citizen Profile Generator</p>
+        <h2 class="space-title">Your Digital Identity</h2>
+        <p class="space-copy">Enter mock credentials to generate a citizen profile. Hover each card to see where your data flows.</p>
+      </header>
+      <div class="panel form-panel">
+        <label class="field">
+          <span>Full Name</span>
+          <input id="id-name" class="field-input" type="text" placeholder="e.g. Alex Morgan" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span>Region</span>
+          <select id="id-region" class="field-input">
+            <option value="eu">European Union</option>
+            <option value="us">United States</option>
+            <option value="brics">BRICS+ Member State</option>
+            <option value="global-south">Global South</option>
+            <option value="au">Australia / NZ</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Employment Sector</span>
+          <select id="id-sector" class="field-input">
+            <option value="tech">Technology</option>
+            <option value="health">Healthcare</option>
+            <option value="creative">Creative Industry</option>
+            <option value="manual">Manual Labour</option>
+            <option value="service">Service Industry</option>
+            <option value="education">Education</option>
+          </select>
+        </label>
+        <button class="action-btn" type="button" onclick="generateDigitalID()">Generate Citizen Profile</button>
+      </div>
+      <div id="id-cards-grid" class="card-grid"></div>
+    </section>
+
+    <section id="space-dashboard" class="space">
+      <header class="space-header">
+        <p class="eyebrow">Global Governance Metrics — 2025</p>
+        <h2 class="space-title">The Progress Dashboard</h2>
+        <p class="space-copy">Click any card to reveal the data beneath the data.</p>
+      </header>
+      <div id="dashboard-grid" class="dashboard-grid"></div>
+    </section>
+
+    <section id="space-purpose" class="space">
+      <header class="space-header">
+        <p class="eyebrow">Employment Futures Analysis</p>
+        <h2 class="space-title">The Purpose Economy</h2>
+        <p class="space-copy">Where every human finds meaning through contribution. Enter your profile to see your future.</p>
+      </header>
+      <div class="panel form-panel">
+        <label class="field">
+          <span>Your Sector</span>
+          <select id="purpose-sector" class="field-input">
+            <option value="tech">Technology / AI Development</option>
+            <option value="health">Healthcare / Biotech</option>
+            <option value="creative">Arts / Creative Economy</option>
+            <option value="manual">Manufacturing / Logistics</option>
+            <option value="service">Hospitality / Retail</option>
+            <option value="education">Education / Research</option>
+            <option value="finance">Finance / Legal</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Years of Experience: <strong id="exp-value">8</strong></span>
+          <input id="experience-slider" class="range-slider" type="range" min="0" max="40" value="8" />
+        </label>
+        <label class="field">
+          <span>Income Level (USD/yr): <strong id="income-value">$45,000</strong></span>
+          <input id="income-slider" class="range-slider" type="range" min="10000" max="200000" step="5000" value="45000" />
+        </label>
+        <button class="action-btn secondary" type="button" onclick="analyzePurpose()">Analyze My Future →</button>
+      </div>
+      <div id="dual-frame" class="dual-frame hidden">
+        <div class="panel utopian-panel">
+          <p class="frame-head">Utopian Projection</p>
+          <div id="utopian-stats"></div>
+        </div>
+        <div class="panel dystopian-panel">
+          <p class="frame-head">Systemic Reality</p>
+          <div id="dystopian-stats"></div>
+        </div>
+      </div>
+      <p id="purpose-question" class="phil-question hidden">"When purpose is assigned by algorithm, is it still purpose?"</p>
+    </section>
+
+    <section id="space-democracy" class="space">
+      <header class="space-header">
+        <p class="eyebrow">Participatory Governance v3.1</p>
+        <h2 class="space-title">Your Vote Matters</h2>
+        <p class="space-copy">Shape global policy through direct democracy. Hover any policy to see the algorithmic layer beneath your choice.</p>
+      </header>
+      <div id="democracy-container" class="stack"></div>
+    </section>
+
+    <section id="space-meta" class="space">
+      <header class="space-header meta-header">
+        <p class="eyebrow warning">Behavioural Surveillance Log</p>
+        <h2 class="space-title">You Are The Data</h2>
+        <p class="space-copy">NEXUS has been monitoring your interactions. Here is everything the platform knows about you.</p>
+      </header>
+      <div id="meta-stats-grid" class="meta-grid"></div>
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-label">nexus-surveillance.log — live</span>
+        </div>
+        <div id="terminal-body" class="terminal-body"></div>
+      </div>
+      <p class="phil-question meta-question">"If you knew you were being watched, would you have made different choices?"</p>
+      <div class="action-row">
+        <button class="ghost-btn" type="button" onclick="exportData()">⬇ Export Interaction Log</button>
+        <button class="ghost-btn" type="button" onclick="copyShareLink()">🔗 Copy Share Link</button>
+        <button class="ghost-btn danger" type="button" onclick="clearData()">✕ Purge Session Data</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="nexus.js"></script>
+</body>
+</html>
